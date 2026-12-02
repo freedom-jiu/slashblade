@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "variant=0": { "model": "slashblade:slashblade" },
+    "variant=1": { "model": "slashblade:slashblade" },
+    "variant=2": { "model": "slashblade:slashblade" },
+    "variant=3": { "model": "slashblade:slashblade" }
+  }
+}
